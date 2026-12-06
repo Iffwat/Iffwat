@@ -7,7 +7,7 @@
 Building software, exploring cloud infrastructure, and automating deployment workflows.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/irsyad-iffwat)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://irsyadiffwatportfolio.vercel.app/#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-irsyadiffwat.com-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://irsyadiffwat.com)
 
 </div>
 
@@ -198,7 +198,7 @@ An AI-powered recommendation system using Aspect-Based Sentiment Analysis (ABSA)
 
 - 💼 LinkedIn: [irsyad-iffwat](https://www.linkedin.com/in/irsyad-iffwat)
 - 📧 Email: [irsyad.iffwat@gmail.com](mailto:irsyad.iffwat@gmail.com)
-- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-three-orpin-x4p66uh4ov.vercel.app/)
+- 🌐 Portfolio: [irsyadiffwat.com](https://irsyadiffwat.com)
 - 🐙 GitHub: [@Iffwat](https://github.com/Iffwat)
 
 ---
